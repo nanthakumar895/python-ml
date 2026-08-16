@@ -1,0 +1,8 @@
+Region,Product,Sales,Units,Date
+North,Widget A,12500,120,2026-01-15
+South,Widget B,8400,85,2026-01-16
+East,Widget A,15200,140,2026-01-18
+West,Widget C,6300,60,2026-01-20
+North,Widget B,9800,95,2026-01-22
+South,Widget A,11000,110,2026-01-25
+West,Widget A,14100,135,2026-01-28
